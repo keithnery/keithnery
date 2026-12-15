@@ -6,15 +6,15 @@
   <img src="https://img.shields.io/badge/JavaScript-1F2937?style=for-the-badge&logo=javascript&logoColor=FDE047" alt="JavaScript">
   <br>
   <!-- Back-end & Database -->
-  <img src="https://img.shields.io/badge/Node.js-064E3B?style=for-the-badge&logo=nodedotjs&logoColor=6EE7B7" alt="Node.js">
-  <img src="https://img.shields.io/badge/Express.js-27272A?style=for-the-badge&logo=express&logoColor=FFFFFF" alt="Express.js">
-  <img src="https://img.shields.io/badge/JWT-500724?style=for-the-badge&logo=jsonwebtokens&logoColor=F472B6" alt="JWT">
-  <img src="https://img.shields.io/badge/SQLite-0C4A6E?style=for-the-badge&logo=sqlite&logoColor=7DD3FC" alt="SQLite">
+  <img src="https://img.shields.io/badge/Node.js-1E1B4B?style=for-the-badge&logo=nodedotjs&logoColor=A7F3D0" alt="Node.js">
+  <img src="https://img.shields.io/badge/Express.js-27272A?style=for-the-badge&logo=express&logoColor=E4E4E7" alt="Express.js">
+  <img src="https://img.shields.io/badge/JWT-3B0764?style=for-the-badge&logo=jsonwebtokens&logoColor=E9D5FF" alt="JWT">
+  <img src="https://img.shields.io/badge/SQLite-172554?style=for-the-badge&logo=sqlite&logoColor=BAE6FD" alt="SQLite">
   <br>
   <!-- Tools -->
-  <img src="https://img.shields.io/badge/Git-431407?style=for-the-badge&logo=git&logoColor=FB923C" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub-090D16?style=for-the-badge&logo=github&logoColor=E2E8F0" alt="GitHub">
-  <img src="https://img.shields.io/badge/Figma-3B0764?style=for-the-badge&logo=figma&logoColor=F43F5E" alt="Figma">
+  <img src="https://img.shields.io/badge/Git-334155?style=for-the-badge&logo=git&logoColor=FDBA74" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=F3F4F6" alt="GitHub">
+  <img src="https://img.shields.io/badge/Figma-3730A3?style=for-the-badge&logo=figma&logoColor=DDD6FE" alt="Figma">
 </p>
 
 <p align="center">
